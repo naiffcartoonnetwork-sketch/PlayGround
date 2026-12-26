@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#11151a"><meta name="description" content="Drop into a tiny island arena, scavenge, build, and be the last one standing.">
+  <title>LAST DROP — Island Royale</title><link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="game-shell" aria-label="Last Drop battle royale game">
+    <header class="topbar"><a class="brand" href="#" aria-label="Last Drop home"><span class="brand-mark">✦</span><span>LAST<span class="brand-light">DROP</span></span></a><div class="top-center"><span class="live-dot"></span> ISLAND ROYALE <span class="season">FIELD TEST 01</span></div><button class="sound-button" id="sound-toggle" aria-label="Toggle sound">♫ <span>SOUND ON</span></button></header>
+    <section class="stage">
+      <canvas id="game" aria-label="Playable battle royale island"></canvas>
+      <div class="map-frame"><div class="map-label">STORM EYE <span>●</span></div><canvas id="minimap" width="120" height="120"></canvas><div class="map-coords">ISLAND / 01</div></div>
+      <div class="match-feed" id="feed"><div><i class="feed-dot gold"></i> SUPPLY DROP inbound</div><div><i class="feed-dot"></i> Safe zone shrinking in <b>1:24</b></div></div>
+      <div class="stage-top"><div class="phase-tag"><span class="phase-pip"></span><span id="phase-text">WAITING FOR DROP</span></div><div class="round-tag">MATCH <b>#00831</b></div></div>
+      <div class="landing-card" id="landing-card"><div class="eyebrow"><span class="tiny-star">✳</span> ONE ISLAND. ONE WINNER.</div><h1>OWN THE<br><span>LAST DROP.</span></h1><p>Scavenge fast. Build smart. Outlast the storm.</p><button class="play-button" id="play-button"><span>DROP IN</span><span class="play-arrow">↗</span></button><div class="landing-foot"><span>SOLO · 12 PLAYERS</span><span class="key-help">MOVE <kbd>W A S D</kbd> &nbsp; AIM <kbd>MOUSE</kbd></span></div></div>
+      <div class="crosshair" id="crosshair"><i></i><i></i><i></i><i></i></div>
+      <div class="player-label" id="player-label">YOU <span>▲</span></div>
+      <div class="kill-toast" id="kill-toast"></div>
+      <div class="result-card hidden" id="result-card"><span class="eyebrow">MATCH COMPLETE</span><h2 id="result-title">ISLAND CHAMPION</h2><p id="result-copy">You outlasted the storm.</p><button class="play-button replay-button" id="replay-button"><span>PLAY AGAIN</span><span class="play-arrow">↻</span></button></div>
+      <div class="mobile-stick" id="mobile-stick"><div class="stick-knob"></div></div><button class="mobile-fire" id="mobile-fire" aria-label="Fire">⌖</button>
+      <div class="bottom-left"><div class="stat-row"><span class="stat-icon heart">♥</span><div class="meter"><div id="health-bar" class="meter-fill health-fill"></div></div><b id="health-value">100</b></div><div class="stat-row shield-row"><span class="stat-icon shield">⬟</span><div class="meter"><div id="shield-bar" class="meter-fill shield-fill"></div></div><b id="shield-value">50</b></div></div>
+      <div class="bottom-center"><div class="weapon-card active-weapon"><span class="weapon-number">1</span><span class="weapon-emoji">⌁</span><span class="weapon-name">BURST AR</span><span class="ammo-count" id="ammo-count">24 <i>/ 96</i></span></div><div class="weapon-card"><span class="weapon-number">2</span><span class="weapon-emoji">⌖</span><span class="weapon-name">SCOUT</span><span class="ammo-count">08 <i>/ 32</i></span></div><div class="weapon-card"><span class="weapon-number">3</span><span class="weapon-emoji">▤</span><span class="weapon-name">WALL</span><span class="ammo-count">∞</span></div></div>
+      <div class="bottom-right"><div class="players-left"><span>♟</span><b id="players-value">12</b><small>LEFT</small></div><div class="elims"><b id="elims-value">0</b><small>ELIMS</small></div></div>
+      <div class="storm-warning hidden" id="storm-warning"><span>⚠</span> THE STORM IS CLOSING</div>
+    </section>
+    <footer class="footer"><span>© 2025 LAST DROP ISLAND ROYALE</span><span>NO SQUAD. NO SECOND CHANCES.</span><span class="fps">LIVE MATCH <i>●</i></span></footer>
+  </main>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
